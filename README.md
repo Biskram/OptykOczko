@@ -1,3 +1,3 @@
 # Salon Optyczny Oczko
 
-Responsywna strona testowa salonu optycznego.
+Publiczna, responsywna strona salonu optycznego.
